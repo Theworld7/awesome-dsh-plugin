@@ -1,0 +1,6 @@
+url: https://github.com/Theworld7/dsh-reflow
+name: Theworld7/dsh-reflow
+category: ui
+description:
+  en: Rewrites the composer draft with a fixed reflow skill, then replaces it or copies the result.
+  zh: 按固定的重排技能改写输入框草稿，结果可以替换回去或复制走。
